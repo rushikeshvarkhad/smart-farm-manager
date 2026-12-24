@@ -1,0 +1,8 @@
+streamlit
+pandas
+pytest
+plotly
+fastapi
+httpx
+streamlit-cookies-controller
+requests

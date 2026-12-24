@@ -1,0 +1,7 @@
+venv/
+database/farm.db
+database/users/
+database/*.db
+__pycache__/
+.pytest_cache/
+*.pyc
