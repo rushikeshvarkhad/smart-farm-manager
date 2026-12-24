@@ -1,0 +1,6 @@
+crop_name,interval_days,note
+Soybean,12,SAMPLE only; mostly rainfed; adjust for rain and soil
+Onion,8,SAMPLE only; adjust for soil and weather
+Sugarcane,10,SAMPLE only; adjust for drip or flood and season
+Tomato,5,SAMPLE only; adjust for drip and weather
+Kapashi,10,SAMPLE only; replace with your own / KVK interval

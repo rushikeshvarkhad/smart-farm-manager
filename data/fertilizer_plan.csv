@@ -1,0 +1,18 @@
+crop_name,stage,days_after_sowing,guidance
+Soybean,Basal dose,0,Quantity as per Soil Health Card / KVK advice
+Soybean,Vegetative check,30,Ask KVK if any top dressing is needed
+Soybean,Pod filling check,55,Ask KVK if any spray or nutrient is needed
+Onion,Basal dose,0,Quantity as per Soil Health Card / KVK advice
+Onion,First top dressing,30,Quantity as per KVK advice
+Onion,Second top dressing,50,Quantity as per KVK advice
+Sugarcane,Basal dose,0,Quantity as per Soil Health Card / KVK advice
+Sugarcane,First top dressing,45,Quantity as per KVK advice
+Sugarcane,Second top dressing,90,Quantity as per KVK advice
+Sugarcane,Third top dressing,150,Quantity as per KVK advice
+Tomato,Basal dose,0,Quantity as per Soil Health Card / KVK advice
+Tomato,First top dressing,20,Quantity as per KVK advice
+Tomato,Second top dressing,40,Quantity as per KVK advice
+Tomato,Third top dressing,60,Quantity as per KVK advice
+Kapashi,Basal dose,0,Quantity as per Soil Health Card / KVK advice
+Kapashi,First top dressing,30,Quantity as per KVK advice
+Kapashi,Second top dressing,60,Quantity as per KVK advice
